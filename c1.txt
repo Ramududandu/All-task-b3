@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 c1 file is modified n master
+=======
+
+>>>>>>> first

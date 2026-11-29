@@ -1,1 +1,4 @@
+<<<<<<< HEAD
 a3 file is modified in master
+====
+>>>>>>> first

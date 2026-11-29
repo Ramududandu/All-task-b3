@@ -1,1 +1,4 @@
+<<<<<<< HEAD
 c3 file is modified in master
+=======
+>>>>>>> first

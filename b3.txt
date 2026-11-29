@@ -1,1 +1,5 @@
-b3 file is modified in master
+<<<<<<< HEAD
+
+=======
+b3 file sis modified
+>>>>>>> first
